@@ -1,10 +1,10 @@
 Welcome to the Locality-Sensitive-Hashing wiki!
 Roadmap
-Step 1: Problem Statement
-Step 2: Dataset (Reuters)
-Step 3: Methodology
-3a. Data pre-processing
-3b. LSH implementation using Jaccard distance
-3c. Improvements - HLSH, Minhas
-3d. Try on different datasets - Quora dataset
-*3e. Try on video search
+1. Problem Statement
+1. Dataset (Reuters)
+1. Step 3: Methodology
+1. Data pre-processing
+1. LSH implementation using Jaccard distance
+1. Improvements - HLSH, Minhas
+1. Try on different datasets - Quora dataset
+1. Try on video search

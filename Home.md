@@ -3,8 +3,8 @@ Roadmap
 1. Problem Statement
 1. Dataset (Reuters)
 1. Methodology
- 1. Data pre-processing
- 1. LSH implementation using Jaccard distance
- 1. Improvements - HLSH, Minhas
- 1. Try on different datasets - Quora dataset
- 1. Try on video search
+ * Data pre-processing
+ * LSH implementation using Jaccard distance
+ * Improvements - HLSH, Minhas
+ * Try on different datasets - Quora dataset
+ * Try on video search

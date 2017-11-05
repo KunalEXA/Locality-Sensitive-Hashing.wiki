@@ -5,6 +5,6 @@ Roadmap
 1. Methodology
  * Data pre-processing
  * LSH implementation using Jaccard distance
- * Improvements - HLSH, Minhas
+ * Improvements - HLSH, Minhash
  * Try on different datasets - Quora dataset
  * Try on video search
